@@ -1,7 +1,8 @@
 # Histórico de mudanças
 
-## Textos e imagem - 2026-12-25
+## PySpark, textos e imagem - 2026-12-25
 
+- Versão do pipeline em PySpark, comparada com a versão em Pandas por testes.
 - Textos revisados e imagem de exemplo refeita.
 - Excel de exemplo publicado: o link do README estava quebrado.
 

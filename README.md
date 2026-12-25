@@ -26,6 +26,7 @@ auditáveis e uma dashboard para acompanhar disponibilidade e priorizar incident
 
 - ingestão e validação de múltiplas fontes CSV;
 - limpeza, normalização e deduplicação com Pandas;
+- o mesmo pipeline [em PySpark](databricks/README.md), com testes que comparam as duas versões;
 - enriquecimento por `host + interface` e fallback por circuito;
 - construção de incidentes por pareamento de `PROBLEM` e `RECOVERY`;
 - métricas de SLA, MTTR, disponibilidade e qualidade do matching;
@@ -109,6 +110,7 @@ operadora. `python scripts/validate_exports.py` confere os arquivos gerados.
 |   |-- analysis.py          # EDA, estatística e recomendações
 |   |-- pipeline.py          # ingestão, qualidade, matching e KPIs
 |   `-- weekly_report.py     # automação de relatório Excel
+|-- databricks/              # o pipeline em PySpark, em um caderno
 |-- sql/                     # schema, índices e views PostgreSQL
 |-- tests/                   # testes de regressão e qualidade
 |-- docs/                    # arquitetura, dicionário e estudos de caso
