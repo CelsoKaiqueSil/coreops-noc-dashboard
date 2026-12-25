@@ -15,7 +15,6 @@ test-results.xml
 htmlcov/
 *.xlsx.lock
 .pbi/
-!docs/examples/*.xlsx
 node_modules/
 dist/
 coverage/
@@ -24,6 +23,7 @@ tmp/
 *.log
 *.zip
 *.xlsx
+!docs/examples/*.xlsx
 *.xls
 *.csv
 !data/raw/*.csv

@@ -1,19 +1,14 @@
-# Security policy
+# Segurança e dados públicos
 
-This repository is a public portfolio demonstration. It must never contain
-production credentials, internal addresses, customer identifiers, exports,
-real incident data, or screenshots from the operational environment.
+Este repositório é uma demonstração com dados fictícios.
 
-## Public-data rules
+- Credenciais ficam em variáveis de ambiente. O arquivo `.env` nunca entra no Git.
+- Exemplos e exportações usam apenas os dados fictícios deste repositório.
+- `python scripts/check_publication.py` procura segredos e endereços internos antes de cada envio. Ele ajuda, mas não
+  substitui a revisão de uma pessoa.
+- Se um segredo for publicado, revogue-o primeiro e depois limpe o histórico.
+- Os endereços IP usam as faixas reservadas para documentação (RFC 5737).
+- A dashboard não se conecta a nenhum sistema. As alterações ficam só no `localStorage` do navegador.
 
-- All people, units, operators, circuits, events, and addresses are fictional.
-- IP addresses use documentation-only ranges from RFC 5737.
-- The demo does not connect to Zabbix, PostgreSQL, OneDrive, or any internal API.
-- Local updates are stored only in the browser through `localStorage`.
-- Production deployment scripts and server configuration are intentionally absent.
-
-## Before every publication
-
-Run the checklist in [`docs/PUBLICATION_CHECKLIST.md`](docs/PUBLICATION_CHECKLIST.md).
-If a secret is ever committed, revoke it first and then rewrite the Git history.
-
+Para relatar uma falha, não anexe credenciais nem dados pessoais. Se o assunto for sensível, use o canal privado de
+segurança do GitHub.

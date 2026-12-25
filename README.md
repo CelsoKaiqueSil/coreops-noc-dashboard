@@ -15,14 +15,14 @@ auditáveis e uma dashboard para acompanhar disponibilidade e priorizar incident
 
 ![Indicadores calculados pelo pipeline sintético](docs/images/preview.png)
 
-<sub>Prévia analítica gerada em Python com dados sintéticos. Não é captura de produção nem comprovação de impacto operacional real.</sub>
+<sub>Imagem gerada em Python com dados sintéticos.</sub>
 
 [Regras e evidências](docs/IMPACT_EVIDENCE.md) ·
 [Escopo da demonstração](docs/DEMO_SCOPE.md) ·
 [Arquitetura](docs/ARCHITECTURE.md) ·
 [Caso Central de Relatórios](docs/REPORT_CENTER_CASE_STUDY.md)
 
-## O que este projeto comprova
+## O que este projeto faz
 
 - ingestão e validação de múltiplas fontes CSV;
 - limpeza, normalização e deduplicação com Pandas;
@@ -47,7 +47,7 @@ de caso de automações que desenvolvi em contexto profissional:
 | [**Service Desk Analytics**](https://github.com/CelsoKaiqueSil/service-desk-analytics) | Consolidação de chamados, backlog, SLA e tempos de atendimento, incluindo média, mediana e P90 | BI, indicadores, reconciliação e comunicação executiva |
 | [**FortiView para Excel/SharePoint**](https://github.com/CelsoKaiqueSil/fortiview-excel-automation) | Coleta agendada de tráfego, backup e atualização padronizada de planilhas | Automação de processos, Excel, agendamento e integração |
 
-Cada automação possui agora um repositório independente, com dados sintéticos,
+Cada automação tem um repositório próprio, com dados sintéticos,
 código executável, testes automatizados e integração contínua. As arquiteturas,
 decisões e resultados também estão reunidos em
 [Portfólio de automações](docs/AUTOMATIONS_PORTFOLIO.md). Por segurança e
@@ -90,12 +90,12 @@ Depois, abra `http://localhost:8000`. Os arquivos gerados ficam em
 
 No Windows PowerShell, use `.\.venv\Scripts\Activate.ps1` em lugar de `source`.
 Sem ativar o ambiente, execute `.\.venv\Scripts\python.exe` em lugar de `python`
-e use `python -m pytest` para os testes. Nao altere politicas globais do sistema.
+e use `python -m pytest` para os testes. Não é preciso mudar políticas do sistema.
 
-Resultado esperado: `quality_summary.json` informa 35 entradas, 1 ruido e
+Resultado esperado: `quality_summary.json` informa 35 entradas, 1 ruído e
 1 duplicidade; `output/coreops_weekly_demo.xlsx` tem Resumo, Incidentes e KPIs por
 operadora. `python scripts/validate_exports.py` confere os arquivos gerados.
-`python scripts/preview.py` regenera a imagem. As metas de SLA sao apenas didaticas.
+`python scripts/preview.py` regenera a imagem. As metas de SLA são didáticas.
 
 ## Camadas do repositório
 

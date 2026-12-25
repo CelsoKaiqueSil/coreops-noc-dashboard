@@ -1,52 +1,43 @@
-# Central de Relatorios: estudo de caso
+# Central de Relatórios: estudo de caso
 
 ## Problema
 
-Consolidar indicadores de chamados e monitoramento em Excel e apresentacoes mensais
-exige selecionar cliente e periodo, reconciliar fontes e preservar o modelo visual.
-Uma coleta concluida nao garante, por si so, cobertura nem correcoes dos indicadores.
+Consolidar indicadores de chamados e monitoramento em Excel e em apresentações mensais exige escolher cliente e
+período, conciliar fontes e manter o modelo visual. E uma coleta concluída não garante que os números estejam completos.
 
-## Abordagem e decisoes
+## Abordagem e decisões
 
 ```mermaid
 flowchart LR
-    A[Fontes ou CSV sintetico] --> B[Coleta versionada]
-    B --> C[Normalizacao e chamados unicos]
+    A[Fontes ou CSV fictício] --> B[Coleta versionada]
+    B --> C[Normalização e chamados únicos]
     C --> D[Cobertura e qualidade]
-    D --> E[Conferencia do coordenador]
-    E --> F[Excel e apresentacao]
-    F --> G[Historico com versao e manifesto]
+    D --> E[Conferência do coordenador]
+    E --> F[Excel e apresentação]
+    F --> G[Histórico com versão e manifesto]
 ```
 
-- Escolha entre um cliente, varios ou todos, sem depender de desmarcar longas listas.
-- Periodo e fonte ficam explicitos; uma base antiga nao representa dados atuais.
-- SLA considera elegiveis, cumpridos, violados e pendentes separadamente.
-- Relatorios de disponibilidade nao confundem tempo fora com prazo do NOC.
-- Coleta e arquivo tem estados distintos: executar, validar, gerar, concluir ou falhar.
-- Ultima base completa permanece disponivel quando uma fonte falha.
-- Atualizacao agendada nao depende de manter o navegador aberto.
-- Historico, manifestos e verificacao de backup ajudam a rastrear cada entrega.
+- Escolha de um cliente, vários ou todos, sem desmarcar listas longas.
+- Período e fonte sempre visíveis, para uma base antiga não parecer atual.
+- SLA com elegíveis, cumpridos, violados e pendentes separados.
+- Tempo fora do ar separado do prazo de atendimento do NOC.
+- Coleta e arquivo com estados distintos: executar, validar, gerar, concluir ou falhar.
+- A última base completa continua disponível quando uma fonte falha.
+- A atualização agendada não depende do navegador aberto.
+- Histórico, manifestos e verificação de backup ajudam a rastrear cada entrega.
 
-## O que este portifolio permite conferir
+## O que conferir neste portfólio
 
-O repositorio [Service Desk Analytics](https://github.com/CelsoKaiqueSil/service-desk-analytics)
-fornece a parte reproduzivel de indicadores e Excel, com dados sinteticos e metodologia.
-O [Zabbix Reporting Pipeline](https://github.com/CelsoKaiqueSil/zabbix-reporting-pipeline)
-demonstra agregacao de metricas, picos e rejeicoes. A arquitetura acima documenta
-o raciocinio do produto; nao afirma que o gerador completo da Central esta publicado.
+- [Service Desk Analytics](https://github.com/CelsoKaiqueSil/service-desk-analytics): indicadores, Excel e metodologia.
+- [Zabbix Reporting Pipeline](https://github.com/CelsoKaiqueSil/zabbix-reporting-pipeline): agregação de métricas,
+  picos e rejeições.
 
-## Validacao que importa
+A Central completa não está publicada. Este texto documenta o raciocínio do produto.
 
-Exemplo didatico: 9 cumpridos + 1 violado + 2 pendentes = 90% entre 10 elegiveis,
-nao 75% entre 12 registros. Os pendentes devem aparecer em indicador proprio.
-No Excel publico a taxa e calculada apenas quando datas de resolucao e prazo existem.
+## Como validar
 
-Metricas de aceite: contagem unica reconciliada, cobertura do periodo, ausencia de
-erros de planilha, formula documentada, arquivo acessivel no historico e falha explicita.
-Nenhum dado ou screenshot operacional e incluido neste estudo.
+Exemplo: 9 cumpridos, 1 violado e 2 pendentes dão **90%** entre 10 elegíveis, e não 75% entre 12 registros. Os
+pendentes aparecem em um indicador próprio.
 
-## Limites
-
-Este documento nao e um produto hospedado, benchmark de producao ou compromisso
-contratual. Integracoes privadas, contatos, modelos de clientes e configuracao de
-servidores nao fazem parte da publicacao.
+Critérios de aceite: contagem única conciliada, período coberto, planilha sem erros, fórmula documentada, arquivo
+acessível no histórico e falha explícita.

@@ -1,10 +1,13 @@
-# Changelog
+# Histórico de mudanças
 
-## Portfolio quality - 2026-10-23
+## Textos e imagem - 2026-12-25
 
-- Previa sintetica reproduzivel, escopo publico/privado e evidencia de impacto.
-- Estudo da Central de Relatorios, sem publicar configuracoes operacionais.
-- CI Windows/Linux e Python 3.10/3.12; lint, cobertura, exportacao e guarda de publicacao.
-- Templates de issues/PRs, Dependabot e instrucoes completas.
+- Textos revisados e imagem de exemplo refeita.
+- Excel de exemplo publicado: o link do README estava quebrado.
 
-Nao muda o sistema operacional privado nem contratos de SLA.
+## Qualidade - 2026-10-23
+
+- Imagem de exemplo reproduzível, escopo da demonstração e evidências.
+- Estudo da Central de Relatórios.
+- CI em Windows e Linux, com Python 3.10 e 3.12: lint, cobertura e exportação.
+- Modelos de issue e PR, Dependabot e instruções completas.

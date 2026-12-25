@@ -1,12 +1,12 @@
-## Problema e mudanca
-Explique a regra alterada e a decisao tomada.
+## Problema e mudança
+Explique a regra alterada e a decisão tomada.
 
-## Evidencias
-- [ ] Testes e exportacao sintetica executados
-- [ ] Totais, ausencias e denominadores reconciliados
-- [ ] Documentacao e exemplo atualizados
+## Evidências
+- [ ] Testes e exportação com dados fictícios executados
+- [ ] Totais, ausências e denominadores conferidos
+- [ ] Documentação e exemplo atualizados
 - [ ] Sem dados corporativos, credenciais ou capturas privadas
 - [ ] Limites e testes pendentes descritos
 
-## Risco e reversao
-Indique impacto e como reverter este commit sem alterar dados externos.
+## Risco e reversão
+Indique o impacto e como reverter este commit sem alterar dados externos.

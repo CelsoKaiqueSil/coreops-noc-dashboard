@@ -1,13 +1,13 @@
-# Evidencias, sem promessas numericas
+# Evidências
 
-| Afirmacao | Evidencia publica | Limite |
-| --- | --- | --- |
-| Tratamento de ruido e duplicidade | quality_summary.json e testes do pipeline | Amostra sintetica |
-| Matching em camadas | host/interface e fallback de circuito | Nao mede acuracia de toda uma operacao |
-| 21 incidentes, sendo 9 ativos | incidents.csv e estudo regenerado | Instante de referencia fixo |
-| Relatorio automatizado | weekly_report.py e workbook gerado no CI | Tempo depende do ambiente e tamanho da entrada |
-| Experiencia em operacoes | Estudos de caso generalizados | Nao comprova cargo formal nem autoria exclusiva de sistemas privados |
+Cada afirmação deste projeto pode ser conferida no próprio repositório.
 
-Para resultados profissionais, registrar autorizacao, periodo, fonte, tamanho da base
-e procedimento de medicao antes de divulgar numeros. Os exemplos nao devem receber
-nomes de clientes reais para parecer mais convincentes.
+| O que o projeto faz | Onde conferir |
+| --- | --- |
+| Remove ruído e duplicidade | [`quality_summary.json`](../data/processed/quality_summary.json) e testes do pipeline |
+| Liga eventos ao inventário em camadas | Por host e interface e, se falhar, pelo circuito |
+| Monta 21 incidentes, 9 deles ativos | [`incidents.csv`](../data/processed/incidents.csv) e [estudo analítico](../analysis/operational_analysis.md) |
+| Gera o relatório semanal | [`weekly_report.py`](../src/coreops_demo/weekly_report.py), executado a cada mudança no GitHub Actions |
+
+Os números vêm de uma amostra fictícia pequena, com data de referência fixa. Eles mostram que as regras funcionam, e
+não o desempenho de uma operação real.
