@@ -26,7 +26,7 @@ auditáveis e uma dashboard para acompanhar disponibilidade e priorizar incident
 
 - ingestão e validação de múltiplas fontes CSV;
 - limpeza, normalização e deduplicação com Pandas;
-- o mesmo pipeline [em PySpark](databricks/README.md), com testes que comparam as duas versões;
+- o mesmo pipeline [em PySpark](databricks/README.md), que roda no Databricks, com testes que comparam as duas versões;
 - enriquecimento por `host + interface` e fallback por circuito;
 - construção de incidentes por pareamento de `PROBLEM` e `RECOVERY`;
 - métricas de SLA, MTTR, disponibilidade e qualidade do matching;
